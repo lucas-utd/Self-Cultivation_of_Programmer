@@ -1,0 +1,12 @@
+# C/C++ build artifacts
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.elf
+*.out
+*.exe
+a.out
+core
+core.*
